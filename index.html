@@ -9,7 +9,7 @@
 <meta property="og:site_name" content="NEXT PLUS Mods">
 <meta property="og:url" content="https://nextplus-mods.github.io/">
 <meta property="og:title" content="NEXT PLUS Mods｜EXVS風チートコード">
-<meta property="og:description" content="ガンダムVS.ガンダムNEXT PLUS（PSP）用。νガンダム・F91・デスティニー・ストライクフリーダム・00ライザー・リボーンズ。PPSSPP と PSP 実機に対応">
+<meta property="og:description" content="ガンダムVS.ガンダムNEXT PLUS（PSP）用。νガンダム・ユニコーン・F91・デスティニー・ストライクフリーダム・00ライザー・リボーンズ。PPSSPP と PSP 実機に対応">
 <meta property="og:image" content="https://nextplus-mods.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -34,6 +34,7 @@
     --gold: #E6B240;
     --gold-hi: #F7CF6A;
     --nu: #FFFFFF;
+    --uc: #FF5A96;
     --oo: #22D3C0;
     --reb: #FF5522;
     --f91: #F2E34A;
@@ -147,7 +148,7 @@
   .feature .frame { background: linear-gradient(135deg, var(--gold), var(--line-hi) 28%, var(--line-hi) 72%, var(--gold)); }
   .trio { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; background: #000; }
   .trio img { display: block; width: 100%; height: auto; }
-  #all .trio, #psp .trio { grid-template-columns: repeat(3, 1fr); }
+  #all .trio, #psp .trio { grid-template-columns: repeat(4, 1fr); }
   .trio::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--gold); box-shadow: 0 0 16px var(--gold); }
   .fb { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: start; padding: 28px 36px 32px; }
   .feature .must { margin-top: 8px; }
@@ -275,6 +276,7 @@
   .tag.sys { color: var(--text); }
   .tag.oo { color: var(--oo); }
   .tag.nu { color: var(--nu); }
+  .tag.uc { color: var(--uc); }
   .tag.reb { color: var(--reb); }
   .tag.f91 { color: var(--f91); }
   .tag.sf { color: var(--sf); }
@@ -289,6 +291,7 @@
   .logf button[aria-pressed="true"] { color: #111; background: var(--gold); border-color: var(--gold); }
   .logf-note { margin: 0 0 18px; font-size: 12px; color: var(--sub); }
   .log[data-f="nu"] .grp:not(:has(.tag.nu, .tag.all)), .log[data-f="nu"] .ent:not(:has(.tag.nu, .tag.all)),
+  .log[data-f="uc"] .grp:not(:has(.tag.uc, .tag.all)), .log[data-f="uc"] .ent:not(:has(.tag.uc, .tag.all)),
   .log[data-f="f91"] .grp:not(:has(.tag.f91, .tag.all)), .log[data-f="f91"] .ent:not(:has(.tag.f91, .tag.all)),
   .log[data-f="de"] .grp:not(:has(.tag.de, .tag.all)), .log[data-f="de"] .ent:not(:has(.tag.de, .tag.all)),
   .log[data-f="sf"] .grp:not(:has(.tag.sf, .tag.all)), .log[data-f="sf"] .ent:not(:has(.tag.sf, .tag.all)),
@@ -399,6 +402,7 @@
     <div class="frame"><div class="in">
       <div class="trio">
         <img src="nu.jpg" alt="" width="960" height="540">
+        <img src="unicorn.jpg" alt="" width="960" height="540">
         <img src="f91.jpg" alt="" width="960" height="540">
         <img src="destiny.jpg" alt="" width="960" height="540">
         <img src="sf.jpg" alt="" width="960" height="540">
@@ -409,23 +413,23 @@
         <div>
           <span class="badge">ALL UNITS</span>
           <h2 data-i18n="all">全機体統合版</h2>
-          <p class="lead" data-i18n="allLead">νガンダム・ガンダムF91・デスティニーガンダム・ストライクフリーダム・ダブルオーライザー・リボーンズガンダムを1つのファイルで使えます。チートは1Pで選んだ機体にだけ効きます</p>
+          <p class="lead" data-i18n="allLead">νガンダム・ユニコーンガンダム・ガンダムF91・デスティニーガンダム・ストライクフリーダム・ダブルオーライザー・リボーンズガンダムを1つのファイルで使えます。チートは1Pで選んだ機体にだけ効きます</p>
         </div>
         <div>
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listAll">
-              <li>EXVSシステム ／ カメラ視野角変更</li>
+              <li>EXVSシステム ／ ロックオン任意解除 (格闘+サーチ) ／ カメラ視野角変更</li>
               <li>覚醒無限 (覚醒技撃ち放題)</li>
               <li>BGMミュート</li>
-              <li>νガンダム用 1個・ガンダムF91用 2個・デスティニーガンダム用 3個・ストライクフリーダム用 2個・ダブルオーライザー用 2個・リボーンズガンダム用 2個（中身は下の機体ごとのファイルと同じです）</li>
+              <li>νガンダム用 1個・ユニコーンガンダム用 3個・ガンダムF91用 2個・デスティニーガンダム用 3個・ストライクフリーダム用 2個・ダブルオーライザー用 2個・リボーンズガンダム用 2個（中身は下の機体ごとのファイルと同じです）</li>
             </ul>
           </details>
           <a class="dl" href="https://github.com/nextplus-mods/nextplus-mods.github.io/releases/latest/download/NPJH50107.ini" data-href-en="https://github.com/nextplus-mods/nextplus-mods.github.io/releases/download/v20261123-231100-en/NPJH50107.ini" download="NPJH50107.ini">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updAll">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updAll">更新 2026-12-08</p>
         </div>
       </div>
     </div></div>
@@ -443,13 +447,14 @@
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listExvs">
               <li>EXVSシステム</li>
+              <li>ロックオン任意解除 (格闘+サーチ)</li>
             </ul>
           </details>
           <a class="dl" href="https://github.com/nextplus-mods/exvs-system/releases/latest/download/NPJH50107.ini" data-href-en="https://github.com/nextplus-mods/exvs-system/releases/download/v20261123-231053-en/NPJH50107.ini" download="NPJH50107.ini">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updExvs">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updExvs">更新 2026-12-08</p>
         </div>
       </div>
     </div></div>
@@ -469,7 +474,7 @@
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listNu">
-              <li>EXVSシステム・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
               <li>νガンダム (EXVS風)</li>
             </ul>
           </details>
@@ -477,7 +482,33 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updNu">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updNu">更新 2026-12-08</p>
+        </div>
+      </div></div>
+    </article>
+
+    <article class="unit" id="unicorn" style="--u: var(--uc)">
+      <div class="frame"><div class="in">
+        <div class="shot"><img src="unicorn.jpg" alt="ユニコーンガンダム（EXVS風）" data-i18n-alt="altUc" width="960" height="540" loading="lazy"></div>
+        <div class="ub">
+          <div class="grow">
+            <p class="series" data-i18n="seriesUc">機動戦士ガンダムUC</p>
+            <h3 data-i18n="uc">EXVS風ユニコーンガンダム</h3>
+          </div>
+          <details>
+            <summary><span data-i18n="contents">入っているコード</span></summary>
+            <ul data-i18n="listUc">
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>ユニコーンガンダム (EXVS風)</li>
+              <li>ユニコーンガンダム (自動迎撃バルカン砲)</li>
+              <li>ユニコーンガンダム (NT-D永続)</li>
+            </ul>
+          </details>
+          <a class="dl" href="https://github.com/nextplus-mods/unicorn-gundam-exvs/releases/latest/download/NPJH50107.ini" data-href-en="https://github.com/nextplus-mods/unicorn-gundam-exvs/releases/latest/download/NPJH50107.ini" download="NPJH50107.ini">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
+            <span data-i18n="dlShort">ダウンロード</span>
+          </a>
+          <p class="meta" data-i18n="updUc">更新 2026-12-08</p>
         </div>
       </div></div>
     </article>
@@ -493,7 +524,7 @@
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listF91">
-              <li>EXVSシステム・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
               <li>ガンダムF91 (EXVS風)</li>
               <li>ガンダムF91 (M.E.P.E.永続)</li>
             </ul>
@@ -502,7 +533,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updF91">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updF91">更新 2026-12-08</p>
         </div>
       </div></div>
     </article>
@@ -518,7 +549,7 @@
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listDe">
-              <li>EXVSシステム・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
               <li>デスティニー (EXVS風)</li>
               <li>デスティニー (開幕ビームシールド)</li>
               <li>デスティニー (S.E.E.D.永続)</li>
@@ -528,7 +559,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updDe">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updDe">更新 2026-12-08</p>
         </div>
       </div></div>
     </article>
@@ -544,7 +575,7 @@
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listSf">
-              <li>EXVSシステム・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
               <li>ストライクフリーダム (EXVS風)</li>
               <li>ストライクフリーダム (S.E.E.D.永続)</li>
             </ul>
@@ -553,7 +584,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updSf">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updSf">更新 2026-12-08</p>
         </div>
       </div></div>
     </article>
@@ -569,7 +600,7 @@
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listOo">
-              <li>EXVSシステム・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
               <li>ダブルオーライザー (EXVS風)</li>
               <li>ダブルオーライザー (TRANS-AM永続)</li>
             </ul>
@@ -578,7 +609,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updOo">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updOo">更新 2026-12-08</p>
         </div>
       </div></div>
     </article>
@@ -594,7 +625,7 @@
           <details>
             <summary><span data-i18n="contents">入っているコード</span></summary>
             <ul data-i18n="listReborns">
-              <li>EXVSシステム・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
+              <li>EXVSシステム・ロックオン任意解除 (格闘+サーチ)・カメラ視野角変更・覚醒無限 (覚醒技撃ち放題)・BGMミュート</li>
               <li>リボーンズガンダム (EXVS風)</li>
               <li>リボーンズガンダム (TRANS-AM永続)</li>
             </ul>
@@ -603,7 +634,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updReborns">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updReborns">更新 2026-12-08</p>
         </div>
       </div></div>
     </article>
@@ -671,6 +702,7 @@
     <div class="frame"><div class="in panel">
       <div class="trio">
         <img src="nu.jpg" alt="" width="960" height="540" loading="lazy">
+        <img src="unicorn.jpg" alt="" width="960" height="540" loading="lazy">
         <img src="f91.jpg" alt="" width="960" height="540" loading="lazy">
         <img src="destiny.jpg" alt="" width="960" height="540" loading="lazy">
         <img src="sf.jpg" alt="" width="960" height="540" loading="lazy">
@@ -681,14 +713,14 @@
         <div>
           <span class="badge">REAL PSP</span>
           <h3 data-i18n="pspTitle">PSP 実機用（プラグイン版）</h3>
-          <p class="lead" data-i18n="pspLead">CFW の入った PSP 実機で、EXVSシステムと6機体のチートを動かすためのプラグインです。PPSSPP では上の ini ファイルを使ってください</p>
+          <p class="lead" data-i18n="pspLead">CFW の入った PSP 実機で、EXVSシステムと7機体のチートを動かすためのプラグインです。PPSSPP では上の ini ファイルを使ってください</p>
         </div>
         <div>
-          <a class="dl" href="https://github.com/nextplus-mods/nextplus-mods.github.io/releases/download/psp-v20261124/NEXTPLUS_Mods_PSP.zip" download="NEXTPLUS_Mods_PSP.zip">
+          <a class="dl" href="https://github.com/nextplus-mods/nextplus-mods.github.io/releases/download/psp-v20261208/NEXTPLUS_Mods_PSP.zip" download="NEXTPLUS_Mods_PSP.zip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
             <span data-i18n="dlShort">ダウンロード</span>
           </a>
-          <p class="meta" data-i18n="updPsp">更新 2026-11-24</p>
+          <p class="meta" data-i18n="updPsp">更新 2026-12-08</p>
           <p class="must" data-i18n="pspMustLag">⚠ 処理落ちすることがあります。あらかじめご了承ください</p>
         </div>
       </div>
@@ -712,9 +744,9 @@
           <h3 data-i18n="contents">入っているコード</h3>
           <ul data-i18n="listPsp">
             <li>EXVSシステム</li>
-            <li>νガンダム (EXVS風)・ガンダムF91 (EXVS風)・デスティニー (EXVS風)・ストライクフリーダム (EXVS風)・ダブルオーライザー (EXVS風)・リボーンズガンダム (EXVS風)</li>
+            <li>νガンダム (EXVS風)・ユニコーンガンダム (EXVS風)・ユニコーンガンダム (自動迎撃バルカン砲)・ガンダムF91 (EXVS風)・デスティニー (EXVS風)・ストライクフリーダム (EXVS風)・ダブルオーライザー (EXVS風)・リボーンズガンダム (EXVS風)</li>
             <li>どれもいつも ON です（ON/OFF の切り替えはできません）</li>
-            <li>カメラ視野角変更・覚醒無限・BGMミュート・M.E.P.E.永続・開幕ビームシールド・S.E.E.D.永続・TRANS-AM永続 は入っていません</li>
+            <li>ロックオン任意解除・カメラ視野角変更・覚醒無限・BGMミュート・M.E.P.E.永続・開幕ビームシールド・S.E.E.D.永続・TRANS-AM永続・NT-D永続 は入っていません</li>
           </ul>
         </div>
         <div class="sub">
@@ -745,6 +777,7 @@
       <div class="logf" role="group" aria-label="Filter">
         <button type="button" data-f="" aria-pressed="true" data-i18n="lfAll">すべて</button>
         <button type="button" data-f="nu" aria-pressed="false" data-i18n="lfNu">νガンダム</button>
+        <button type="button" data-f="uc" aria-pressed="false" data-i18n="lfUc">ユニコーン</button>
         <button type="button" data-f="f91" aria-pressed="false" data-i18n="lfF91">F91</button>
         <button type="button" data-f="de" aria-pressed="false" data-i18n="lfDe">デスティニー</button>
         <button type="button" data-f="sf" aria-pressed="false" data-i18n="lfSf">ストライクフリーダム</button>
@@ -755,6 +788,29 @@
       </div>
       <p class="logf-note" data-i18n="lfNote">機体で絞ると、「全機体」の更新も一緒に出ます</p>
       <div class="log" data-i18n="logList">
+        <div class="ent">
+          <p class="d">2026-12-08</p>
+          <div class="grp"><span class="tag all">全機体</span><span class="tag sys">EXVSシステム</span>
+            <ul>
+              <li>ガンダムF91の機体各部が光るようになりました。2P〜4P・CPU も光ります</li>
+              <li>ロックオン任意解除を EXVSシステムから分けて、1つのコードにしました。使わないときは OFF にできます</li>
+            </ul>
+          </div>
+          <div class="grp"><span class="tag uc">ユニコーンガンダム</span>
+            <ul>
+              <li><span class="new">公開</span>ユニコーンガンダムを公開しました。全機体統合版にも入っています</li>
+              <li><span class="new">追加</span>「ユニコーンガンダム (自動迎撃バルカン砲)」</li>
+              <li><span class="new">追加</span>「ユニコーンガンダム (NT-D永続)」</li>
+            </ul>
+          </div>
+          <div class="grp"><span class="tag psp">PSP 実機</span>
+            <ul>
+              <li><span class="new">追加</span>ユニコーンガンダムを PSP 実機用にも入れました</li>
+              <li>ガンダムF91の機体各部の光を入れました</li>
+              <li>PSP 実機用から、ロックオン任意解除を外しました</li>
+            </ul>
+          </div>
+        </div>
         <div class="ent">
           <p class="d">2026-11-24</p>
           <div class="grp"><span class="tag all">全機体</span><span class="tag sys">EXVSシステム</span>
@@ -1245,11 +1301,13 @@
       meta: 'Tested on PPSSPP v1.20.4 (Windows)',
       reborns: 'EXVS-Style Reborns Gundam',
       nu: 'EXVS-Style Nu Gundam',
+      uc: 'EXVS-Style Unicorn Gundam',
       oo: 'EXVS-Style 00 Raiser',
       f91: 'EXVS-Style Gundam F91',
       sf: 'EXVS-Style Strike Freedom',
       de: 'EXVS-Style Destiny Gundam',
       seriesNu: 'Char’s Counterattack',
+      seriesUc: 'Mobile Suit Gundam Unicorn',
       seriesF91: 'Mobile Suit Gundam F91',
       seriesSeedD: 'Mobile Suit Gundam SEED DESTINY',
       series00: 'Mobile Suit Gundam 00',
@@ -1285,32 +1343,35 @@
       tip3: 'Is the game ID <code>NPJH50107</code> (Japanese version)? Other versions are not supported',
       oneFile: 'All files have the same name, and only one of them can be in <code>PSP/Cheats</code> at a time. To use all units, pick “All Units Combined”',
       all: 'All Units Combined',
-      allLead: 'Nu Gundam, Gundam F91, Destiny Gundam, Strike Freedom, 00 Raiser and Reborns Gundam in one file. The cheats only affect the unit chosen as Player 1',
+      allLead: 'Nu Gundam, Unicorn Gundam, Gundam F91, Destiny Gundam, Strike Freedom, 00 Raiser and Reborns Gundam in one file. The cheats only affect the unit chosen as Player 1',
       contents: 'Included codes',
-      updAll: 'Updated 2026-11-24',
-      updSf: 'Updated 2026-11-24',
-      updDe: 'Updated 2026-11-24',
-      updReborns: 'Updated 2026-11-24',
-      updNu: 'Updated 2026-11-24',
-      updOo: 'Updated 2026-11-24',
-      updF91: 'Updated 2026-11-24',
+      updAll: 'Updated 2026-12-08',
+      updSf: 'Updated 2026-12-08',
+      updDe: 'Updated 2026-12-08',
+      updReborns: 'Updated 2026-12-08',
+      updNu: 'Updated 2026-12-08',
+      updUc: 'Updated 2026-12-08',
+      updOo: 'Updated 2026-12-08',
+      updF91: 'Updated 2026-12-08',
       exvs: 'EXVS System Only',
       exvsLead: 'Use the EXVS System on its own, without any unit codes',
-      listExvs: '<li>EXVS System</li>',
-      updExvs: 'Updated 2026-11-24',
-      listAll: '<li>EXVS System / Wider Camera FOV</li><li>Infinite Awakening (Unlimited Awakening Attacks)</li><li>BGM Mute</li><li>1 Nu Gundam cheat, 2 Gundam F91 cheats, 3 Destiny Gundam cheats, 2 Strike Freedom cheats, 2 00 Raiser cheats, 2 Reborns Gundam cheats (the same as in the per-unit files below)</li>',
-      listReborns: '<li>EXVS System, Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Reborns Gundam (EXVS Style)</li><li>Reborns Gundam (Infinite TRANS-AM)</li>',
-      listNu: '<li>EXVS System, Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Nu Gundam (EXVS Style)</li>',
-      listF91: '<li>EXVS System, Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Gundam F91 (EXVS Style)</li><li>Gundam F91 (Infinite M.E.P.E.)</li>',
-      listSf: '<li>EXVS System, Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Strike Freedom (EXVS Style)</li><li>Strike Freedom (Infinite S.E.E.D.)</li>',
-      listDe: '<li>EXVS System, Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Destiny Gundam (EXVS Style)</li><li>Destiny Gundam (Beam Shield from the Start)</li><li>Destiny Gundam (Infinite S.E.E.D.)</li>',
-      listOo: '<li>EXVS System, Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>00 Raiser (EXVS Style)</li><li>00 Raiser (Infinite TRANS-AM)</li>',
+      listExvs: '<li>EXVS System</li><li>Manual Lock-Off (Melee + Search)</li>',
+      updExvs: 'Updated 2026-12-08',
+      listAll: '<li>EXVS System / Manual Lock-Off (Melee + Search) / Wider Camera FOV</li><li>Infinite Awakening (Unlimited Awakening Attacks)</li><li>BGM Mute</li><li>1 Nu Gundam cheat, 3 Unicorn Gundam cheats, 2 Gundam F91 cheats, 3 Destiny Gundam cheats, 2 Strike Freedom cheats, 2 00 Raiser cheats, 2 Reborns Gundam cheats (the same as in the per-unit files below)</li>',
+      listReborns: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Reborns Gundam (EXVS Style)</li><li>Reborns Gundam (Infinite TRANS-AM)</li>',
+      listNu: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Nu Gundam (EXVS Style)</li>',
+      listUc: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Unicorn Gundam (EXVS Style)</li><li>Unicorn Gundam (Auto-Intercept Vulcan)</li><li>Unicorn Gundam (Infinite NT-D)</li>',
+      listF91: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Gundam F91 (EXVS Style)</li><li>Gundam F91 (Infinite M.E.P.E.)</li>',
+      listSf: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Strike Freedom (EXVS Style)</li><li>Strike Freedom (Infinite S.E.E.D.)</li>',
+      listDe: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>Destiny Gundam (EXVS Style)</li><li>Destiny Gundam (Beam Shield from the Start)</li><li>Destiny Gundam (Infinite S.E.E.D.)</li>',
+      listOo: '<li>EXVS System, Manual Lock-Off (Melee + Search), Wider Camera FOV, Infinite Awakening (Unlimited Awakening Attacks), BGM Mute</li><li>00 Raiser (EXVS Style)</li><li>00 Raiser (Infinite TRANS-AM)</li>',
       toPsp: 'For a real PSP',
       secPsp: 'For a real PSP',
       pspTitle: 'Real PSP version (plugin)',
-      pspLead: 'A plugin that runs the EXVS System and the 6 unit cheats on a real PSP with custom firmware (CFW). On PPSSPP, use the ini files above',
+      pspLead: 'A plugin that runs the EXVS System and the 7 unit cheats on a real PSP with custom firmware (CFW). On PPSSPP, use the ini files above',
       lfAll: 'All',
       lfNu: 'Nu Gundam',
+      lfUc: 'Unicorn',
       lfF91: 'F91',
       lfDe: 'Destiny',
       lfSf: 'Strike Freedom',
@@ -1327,7 +1388,7 @@
       suRefName: 'Refresh interval',
       suRefWhere: 'The “Cheats” screen in the game (the default 77 ms does not work correctly)',
       setupFoot: 'Use the <b>latest official version</b> of PPSSPP. See <a href="#sec-howto">How to use</a> for the full steps',
-      updPsp: 'Updated 2026-11-24',
+      updPsp: 'Updated 2026-12-08',
       pspMustLag: '⚠ The game may slow down at times. Thank you for your understanding',
       pspStep1: 'Unzip the downloaded file and copy the <code>seplugins</code> folder inside it to the top of the PSP’s Memory Stick (if <code>seplugins</code> is already there, add the contents to it)',
       cfwLabel: 'Your CFW',
@@ -1340,7 +1401,7 @@
       pspStep3Ark: 'If you use CWCheat, turn off the CWCheat line (the line with <code>cwcheat.prx</code>): in <code>PLUGINS.TXT</code>, change the <code>on</code> at the end to <code>off</code>; in <code>game.txt</code>, change the <code>1</code> at the end to <code>0</code>',
       pspStep3: 'If you use CWCheat, turn it off by changing the <code>1</code> at the end of the CWCheat line in <code>game.txt</code> to <code>0</code>',
       pspStep4: 'End the USB connection, start the game, pick the unit as <b>Player 1</b> and start a battle (the cheats only affect Player 1’s unit)',
-      listPsp: '<li>EXVS System</li><li>Nu Gundam (EXVS Style), Gundam F91 (EXVS Style), Destiny Gundam (EXVS Style), Strike Freedom (EXVS Style), 00 Raiser (EXVS Style), Reborns Gundam (EXVS Style)</li><li>All of them are always ON (they cannot be turned on or off)</li><li>Wider Camera FOV, Infinite Awakening, BGM Mute, Infinite M.E.P.E., Beam Shield from the Start, Infinite S.E.E.D. and Infinite TRANS-AM are not included</li>',
+      listPsp: '<li>EXVS System</li><li>Nu Gundam (EXVS Style), Unicorn Gundam (EXVS Style), Unicorn Gundam (Auto-Intercept Vulcan), Gundam F91 (EXVS Style), Destiny Gundam (EXVS Style), Strike Freedom (EXVS Style), 00 Raiser (EXVS Style), Reborns Gundam (EXVS Style)</li><li>All of them are always ON (they cannot be turned on or off)</li><li>Manual Lock-Off, Wider Camera FOV, Infinite Awakening, BGM Mute, Infinite M.E.P.E., Beam Shield from the Start, Infinite S.E.E.D., Infinite TRANS-AM and Infinite NT-D are not included</li>',
       pspNote1: 'Tested on a PSP-3000 with CFW ARK. Other CFWs have not been tested',
       pspNote4: 'The cheats start working about 20 seconds after the game is started (so that they do not get in the way of the game starting)',
       pspNote2: 'The plugin writes a small log file (<code>log.txt</code>) in <code>seplugins/exvs</code>',
@@ -1350,6 +1411,22 @@
       pspTip2: 'Check the location and names of <code>seplugins/exvsplug.prx</code> and <code>seplugins/exvs/exvs.bin</code>, and the line in <code>game.txt</code> (<code>PLUGINS.TXT</code> for ARK)',
       log: 'Update history',
       logList:
+        '<div class="ent"><p class="d">2026-12-08</p>' +
+          '<div class="grp"><span class="tag all">All units</span><span class="tag sys">EXVS System</span><ul>' +
+            '<li>Parts of Gundam F91 now glow. 2P–4P and CPU units glow too</li>' +
+            '<li>Manual Lock-Off is now its own code, split from the EXVS System. You can turn it OFF when you don’t use it</li>' +
+          '</ul></div>' +
+          '<div class="grp"><span class="tag uc">Unicorn Gundam</span><ul>' +
+            '<li><span class="new">RELEASE</span>Released Unicorn Gundam. It is also in the All Units Combined file</li>' +
+            '<li><span class="new">NEW</span>“Unicorn Gundam (Auto-Intercept Vulcan)”</li>' +
+            '<li><span class="new">NEW</span>“Unicorn Gundam (Infinite NT-D)”</li>' +
+          '</ul></div>' +
+          '<div class="grp"><span class="tag psp">Real PSP</span><ul>' +
+            '<li><span class="new">NEW</span>Added Unicorn Gundam to the real PSP version</li>' +
+            '<li>Added the Gundam F91 glow</li>' +
+            '<li>Removed Manual Lock-Off from the real PSP version</li>' +
+          '</ul></div>' +
+        '</div>' +
         '<div class="ent"><p class="d">2026-11-24</p>' +
           '<div class="grp"><span class="tag all">All units</span><span class="tag sys">EXVS System</span><ul>' +
             '<li>Parts of Destiny Gundam (the long-range beam cannon sensor, the eyes, and the sensors on the forehead and the back of the head) now glow (also for 2P–4P and CPU units)</li>' +
@@ -1674,6 +1751,7 @@
       discord: 'Bug reports: Discord',
       altReborns: 'Reborns Gundam (EXVS-style)',
       altNu: 'Nu Gundam (EXVS-style)',
+      altUc: 'Unicorn Gundam (EXVS-style)',
       altOo: '00 Raiser (EXVS-style)',
       altF91: 'Gundam F91 (EXVS-style)',
       altSf: 'Strike Freedom (EXVS-style)',
